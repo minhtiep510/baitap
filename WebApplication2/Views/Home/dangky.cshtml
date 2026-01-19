@@ -1,0 +1,21 @@
+@{
+    ViewData["Title"] = "Đăng ký";
+}
+<div class="container">
+    <div class="form-login">
+        <div class="form-heading"><h2>Đăng ký</h2></div>
+        <div>
+            <i class="fa-solid fa-user"></i><input type="text" class="form-text" placeholder="Nhập tên đăng nhập">
+        </div>
+        <div>
+            <i class="fa-solid fa-lock"></i><input type="password" class="form-text" placeholder="Nhập mật khẩu">
+        </div>
+        <div>
+            <i class="fa-solid fa-lock"></i><input type="password" class="form-text" placeholder="Nhập lại mật khẩu">
+        </div>
+        <div><input type="submit" value="Đăng ký"></div>
+        <div>
+            <p>Nếu bạn đã có tài khoản?,<a asp-controller="Home" asp-action="Login">Đăng nhập ngay</a></p>
+    </div>
+</div>
+</div>

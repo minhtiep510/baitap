@@ -25,9 +25,9 @@ C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\stat
 C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\staticwebassets.build.json.cache
 C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\staticwebassets.development.json
 C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\staticwebassets.build.endpoints.json
-C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
 C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\WebApplication2.dll
 C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\refint\WebApplication2.dll
 C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\WebApplication2.pdb
 C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\WebApplication2.genruntimeconfig.cache
 C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\ref\WebApplication2.dll
+C:\Users\Tiep\source\repos\WebApplication2\WebApplication2\obj\Debug\net8.0\WebApplication2.sourcelink.json
